@@ -1,0 +1,15 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#FAFAF7"><link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/instrument.woff2" as="font" type="font/woff2" crossorigin><link rel="icon" href="img/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/clinic.css">
+<title>Agenda · Tília Podologia</title></head><body>
+<div id="demo"></div>
+<header class="bar"><div id="brand"></div><nav class="views" aria-label="Visualização"><button type="button" data-view="dia">Dia</button><button type="button" data-view="semana">Semana</button></nav>
+<button type="button" class="btn primary" id="new" data-new><span class="i-slot"></span>Novo agendamento</button></header>
+<div class="wrap" id="wrap"><main class="agenda"><div class="date"><h1 id="title"></h1>
+<div class="nav"><button type="button" class="btn" data-go="hoje">Hoje</button><button type="button" class="sq" data-go="-1" id="prev" aria-label="Semana anterior"></button><div id="week"></div><button type="button" class="sq" data-go="1" id="fwd" aria-label="Próxima semana"></button></div></div>
+<div id="pros" role="group" aria-label="Profissional"></div>
+<div class="scroll" id="scroll" tabindex="0" role="region" aria-label="Agenda"><div class="heads" id="heads"></div><div id="grid"></div></div>
+<div id="list"></div>
+<div class="legend" id="legend"></div></main>
+<aside id="side" aria-label="Próximos atendimentos"></aside></div>
+<footer class="foot"><button type="button" data-reset>Reiniciar demonstração</button></footer>
+<dialog id="panel" aria-labelledby="p-title"></dialog>
+<script type="module" src="js/clinic.js"></script></body></html>
