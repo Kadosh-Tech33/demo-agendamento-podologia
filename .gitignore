@@ -1,0 +1,10 @@
+node_modules/
+dist/
+build/
+_site/
+.env
+.env.*
+.vercel/
+prints/
+.DS_Store
+Thumbs.db
